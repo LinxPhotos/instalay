@@ -1,0 +1,5 @@
+= 2026-11-18
+
+== Marketing site is instalay.linx.photos
+
+README and the Homebrew cask homepage point at https://instalay.linx.photos/. The product home is https://linx.photos/. The old `linxphotos.github.io/InstaLay` path is not served.

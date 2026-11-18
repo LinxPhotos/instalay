@@ -92,7 +92,7 @@ jobs:
             url "https://github.com/LinxPhotos/InstaLay/releases/download/v#{version}/InstaLay-#{version}-macos-#{arch}.zip"
             name "InstaLay"
             desc "Batch canvas and tapestry layouts for Instagram aspect ratios"
-            homepage "https://linxphotos.github.io/InstaLay"
+            homepage "https://instalay.linx.photos/"
 
             app "InstaLay.app"
 

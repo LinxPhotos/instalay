@@ -4,6 +4,7 @@ All notable changes to InstaLay are documented here.
 
 == Timeline
 
+* link:changelog-details/2026-11-18%20-%20marketing%20site%20on%20instalay%20domain.adoc[2026-11-18 — Marketing site is instalay.linx.photos]
 * **0.8.2** (2026-10-09) — Save history restore; legacy tapestry layout preservation; export/history fixes since 0.8.1.
 * link:changelog-details/2026-10-09%20-%20project%20auto-save%20history.adoc[2026-10-09 — Project auto-save history (restore)]
 * **0.8.1** (2026-10-09) — Export destination-first + background render; tapestry photo gap fix; drop shadow controls; export settings only in export dialog.

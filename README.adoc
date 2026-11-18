@@ -18,7 +18,7 @@ ifdef::env-github[]
 <h3 align="center">InstaLay</h3>
 <p align="center">
 Batch canvas, no-crop framing, and tapestry layouts for Instagram.<br />
-<a href="https://linxphotos.github.io/InstaLay/"><strong>Explore the docs »</strong></a><br /><br />
+<a href="https://instalay.linx.photos/"><strong>Explore the docs »</strong></a><br /><br />
 <a href="https://github.com/LinxPhotos/InstaLay/issues">Report Bug</a>
 &middot;
 <a href="https://github.com/LinxPhotos/InstaLay/issues">Request Feature</a>
@@ -40,7 +40,7 @@ image:https://img.shields.io/badge/Docs-Linx%20Photos-0ea5e9?style=for-the-badge
 
 Batch canvas, no-crop framing, and tapestry layouts for Instagram.
 
-link:https://linxphotos.github.io/InstaLay/[Explore the docs] ·
+link:https://instalay.linx.photos/[Explore the docs] ·
 link:https://github.com/LinxPhotos/InstaLay/issues[Report Bug] ·
 link:https://github.com/LinxPhotos/InstaLay/issues[Request Feature]
 endif::[]
@@ -136,9 +136,9 @@ Workflows:
 * `.github/workflows/web-app.yml` — Flutter web editor → `app.instalay.linx.photos` (see `docs/WEB-APP-DEPLOY.adoc`)
 * `.github/workflows/ms-store.yml` — Partner Center upload checklist
 
-Docs / buy site: https://linxphotos.github.io/InstaLay/ (GitHub Pages)
+Docs / buy site: https://instalay.linx.photos/
 
-Org / product home: https://linxphotos.github.io/
+Product home: https://linx.photos/
 
 Portfolio: https://linx.photos/
 
