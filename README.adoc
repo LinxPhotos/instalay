@@ -49,6 +49,8 @@ endif::[]
 
 InstaLay puts each photo on a canvas at a ratio you choose (default Instagram feed *4:5*), with a pixel-accurate border and a photographic mat. Thumbnails show the canvas applied. Export with Lanczos-2 / Lanczos-3 (or cubic / linear / nearest). Build SCRL-style tapestry panoramas that slice into carousel frames. Save projects with version history — posting to Instagram freezes a version; clone to keep editing.
 
+image::docs/images/instalay-editor.png[alt="The InstaLay editor with a sample project open, showing the batch canvas, aspect ratios, and photographic mat settings",width=800]
+
 Potential alternate name: `LayMaker`.
 
 * Owner: link:https://github.com/LinxPhotos[Linx] (`LinxPhotos` on GitHub)

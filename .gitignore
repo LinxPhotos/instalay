@@ -61,6 +61,8 @@ website/.solid/
 !docs/WEB-APP-DEPLOY.adoc
 !docs/INSTALAY-BRIDGE.adoc
 !docs/canvas-workspace.adoc
+!docs/images/
+!docs/images/**
 
 !assets/
 !assets/**
