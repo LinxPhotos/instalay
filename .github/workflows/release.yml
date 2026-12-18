@@ -121,7 +121,7 @@ jobs:
             xz-utils \
             libbrotli-dev libgif-dev libjpeg-dev libpng-dev libwebp-dev \
             libunwind-dev \
-            libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev libgstreamer-plugins-good1.0-dev \
+            libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev gstreamer1.0-plugins-good \
             libavif-dev libaom-dev libdav1d-dev
 
       - name: Install Inno Setup (Windows)

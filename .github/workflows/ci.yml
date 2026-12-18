@@ -30,7 +30,7 @@ jobs:
             liblzma-dev libstdc++-12-dev \
             xz-utils \
             libunwind-dev \
-            libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev libgstreamer-plugins-good1.0-dev \
+            libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev gstreamer1.0-plugins-good \
             libavif-dev libaom-dev libdav1d-dev
       - run: flutter pub get
       - run: flutter analyze
