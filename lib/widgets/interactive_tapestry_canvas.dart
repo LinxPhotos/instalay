@@ -1821,6 +1821,7 @@ class _InteractiveTapestryCanvasState extends State<InteractiveTapestryCanvas>
   Future<void> _runPhotoContextMenu(String id, RelativeRect position) async {
     _selectPhoto(id);
     while (mounted) {
+      if (!mounted) return;
       final chosen = await showMenu<String>(
         context: context,
         position: position,
@@ -1847,6 +1848,7 @@ class _InteractiveTapestryCanvasState extends State<InteractiveTapestryCanvas>
   Future<void> _runTextContextMenu(String id, RelativeRect position) async {
     _selectText(id);
     while (mounted) {
+      if (!mounted) return;
       final chosen = await showMenu<String>(
         context: context,
         position: position,
